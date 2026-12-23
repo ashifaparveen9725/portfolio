@@ -1457,6 +1457,24 @@ a.fact-link strong {
   box-shadow: 0 8px 20px rgba(117, 24, 51, 0.08);
 }
 
+.case-study-media {
+  width: 100%;
+  aspect-ratio: 9 / 19;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid rgba(117, 24, 51, 0.16);
+  background: #0d1629;
+  margin-bottom: 10px;
+}
+
+.case-study-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
 .case-study-blueprint {
   width: 100%;
   aspect-ratio: 4 / 3;
